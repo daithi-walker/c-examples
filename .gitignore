@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.a
+*.dSYM/
+
+# Compiled binaries (no extension on macOS)
+hello_world/hello
+bounce_demo/bounce
+bounce_demo/bounce.c
+qc/double_slit/double_slit
+qc/hydrogen_orbitals/orbitals
+qc/wave_packet/wave_packet
+
+# Test binaries
+hello_world/test/test_hello
+bounce_demo/test/test_bounce
+qc/double_slit/test/test_double_slit
+qc/hydrogen_orbitals/test/test_orbitals
+qc/wave_packet/test/test_wave_packet
